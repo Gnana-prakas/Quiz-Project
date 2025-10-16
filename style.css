@@ -1,0 +1,48 @@
+.a {
+  color: white;
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 80px;
+  font-weight: bolder;
+}
+.b {
+  text-align: center;
+  background-color: black;
+  height: 150px;
+  padding-top: 30px;
+}
+.c {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: orange;
+  font-size: 30px;
+  font-weight: lighter;
+  text-align: center;
+}
+.d {
+  text-align: center;
+}
+.e {
+  text-align: center;
+  display: block;
+}
+body {
+  background-color: lightgoldenrodyellow;
+}
+button {
+  color: white;
+  font-size: 25px;
+  border-radius: 10px;
+  background-color: rgb(3, 150, 3);
+  height: 50px;
+  width: 300px;
+  display: block;
+  margin: 20px auto;
+  cursor: pointer;
+}
+button:hover {
+  background-color: darkgreen;
+}
+#Solved {
+  text-align: center;
+  font-size: medium;
+}
